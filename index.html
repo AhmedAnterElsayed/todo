@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Todo List</h1>
+    </header>
+
+    <main>
+        <section id="projects">
+            <h2>Projects</h2>
+            <ul id="project-list"></ul>
+            <input type="text" id="new-project-name" placeholder="New Project Name">
+            <button id="add-project">Add Project</button>
+        </section>
+
+        <section id="todos">
+            <h2>Todos</h2>
+            <ul id="todo-list"></ul>
+            <input type="text" id="todo-title" placeholder="Title">
+            <input type="text" id="todo-desc" placeholder="Description">
+            <input type="date" id="todo-due">
+            <select id="todo-priority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+            <button id="add-todo">Add Todo</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
